@@ -1,0 +1,21 @@
+[gd_scene load_steps=1 format=3]
+
+[node name="SawBlade" type="Node2D"]
+
+[node name="Glow" type="Polygon2D" parent="."]
+color = Color(1, 0.6, 0.15, 0.25)
+scale = Vector2(1.5, 1.5)
+polygon = PackedVector2Array(30, 0, 18.48, 7.65, 21.21, 21.21, 7.65, 18.48, 0, 30, -7.65, 18.48, -21.21, 21.21, -18.48, 7.65, -30, 0, -18.48, -7.65, -21.21, -21.21, -7.65, -18.48, 0, -30, 7.65, -18.48, 21.21, -21.21, 18.48, -7.65)
+
+[node name="Body" type="Polygon2D" parent="."]
+color = Color(0.35, 0.18, 0.03, 1)
+antialiased = true
+polygon = PackedVector2Array(30, 0, 18.48, 7.65, 21.21, 21.21, 7.65, 18.48, 0, 30, -7.65, 18.48, -21.21, 21.21, -18.48, 7.65, -30, 0, -18.48, -7.65, -21.21, -21.21, -7.65, -18.48, 0, -30, 7.65, -18.48, 21.21, -21.21, 18.48, -7.65)
+
+[node name="Outline" type="Line2D" parent="."]
+points = PackedVector2Array(30, 0, 18.48, 7.65, 21.21, 21.21, 7.65, 18.48, 0, 30, -7.65, 18.48, -21.21, 21.21, -18.48, 7.65, -30, 0, -18.48, -7.65, -21.21, -21.21, -7.65, -18.48, 0, -30, 7.65, -18.48, 21.21, -21.21, 18.48, -7.65)
+closed = true
+width = 4.0
+default_color = Color(1, 0.65, 0.15, 1)
+joint_mode = 1
+antialiased = true

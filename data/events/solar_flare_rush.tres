@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/sectors/event_solar_flare.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = &"solar_flare_rush"
+display_name = "Solar Flare Rush"
+description = "Survive 20 waves of faster enemies. All Tech Cores earned are doubled."
+kind = 0
+color = Color(1, 0.55, 0.15, 1)
+sector = ExtResource("2")
+energy_cost = 1

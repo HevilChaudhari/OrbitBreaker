@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BlueprintData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/blueprint_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"weapon_calibration"
+display_name = "Weapon Calibration"
+description = "Permanently boosts all weapon damage."
+stat = &"damage"
+value_per_stack = 0.03
+max_stacks = 10
+color = Color(1, 0.45, 0.55, 1)

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MetaUpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/meta_upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"damage_level"
+display_name = "Overclocked Weapons"
+description = "Multiplies the damage of every weapon."
+color = Color(1, 0.35, 0.5, 1)
+max_level = 15
+base_value = 1.0
+value_per_level = 0.1
+value_format = "x%.2f"
+display_scale = 1.0
+base_cost = 30
+cost_growth = 1.4

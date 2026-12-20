@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/weapons/frost_pulse.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = &"frost_pulse"
+display_name = "Frost Pulse"
+description = "An expanding ring that briefly slows every enemy it touches."
+kind = 0
+max_level = 5
+color = Color(0.5, 0.85, 1, 1)
+level_notes = PackedStringArray("Slowing pulse every ~6 seconds", "Wider pulse, faster cooldown", "Stronger slow, longer chill", "Wider pulse, faster cooldown", "Stronger slow, longer chill")
+scene = ExtResource("2")
+mount = 3
+fire_sound = &"frost"

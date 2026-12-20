@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/weapons/saw_blades.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = &"saw_blades"
+display_name = "Spinning Saw Blades"
+description = "Blades orbit outside the ring and shred anything they touch."
+kind = 0
+max_level = 5
+color = Color(1, 0.6, 0.15, 1)
+level_notes = PackedStringArray("2 blades orbit the ring", "3 blades, more damage", "4 blades, more damage", "5 blades, more damage", "6 blades, more damage")
+scene = ExtResource("2")
+mount = 2

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"wider_shield"
+display_name = "Wider Shield Arc"
+description = "Stretches the shield arc around the ring."
+kind = 1
+max_level = 5
+color = Color(0.3, 1, 0.8, 1)
+level_notes = PackedStringArray("+14 degrees of shield arc", "+14 degrees of shield arc", "+14 degrees of shield arc", "+14 degrees of shield arc", "+14 degrees of shield arc")
+stat = &"shield_arc"
+value_per_level = 14.0

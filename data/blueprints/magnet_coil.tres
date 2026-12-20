@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BlueprintData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/blueprint_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"magnet_coil"
+display_name = "Magnet Coil"
+description = "Permanently widens the shard pickup range."
+stat = &"magnet"
+value_per_stack = 15.0
+max_stacks = 10
+color = Color(0.65, 0.5, 1, 1)

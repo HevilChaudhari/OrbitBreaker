@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MetaUpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/meta_upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"hull_level"
+display_name = "Reinforced Hull"
+description = "Increases the station's starting hull."
+color = Color(0.15, 0.95, 0.6, 1)
+max_level = 15
+base_value = 100.0
+value_per_level = 20.0
+value_format = "%d HP"
+display_scale = 1.0
+base_cost = 20
+cost_growth = 1.35

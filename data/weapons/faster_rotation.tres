@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"faster_rotation"
+display_name = "Faster Ring Rotation"
+description = "The ring turns further for every sweep of the dial."
+kind = 1
+max_level = 5
+color = Color(0.7, 0.5, 1, 1)
+level_notes = PackedStringArray("+20% ring rotation speed", "+20% ring rotation speed", "+20% ring rotation speed", "+20% ring rotation speed", "+20% ring rotation speed")
+stat = &"rotation_speed"
+value_per_level = 0.2

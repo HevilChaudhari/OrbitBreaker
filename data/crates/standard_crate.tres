@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CrateData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/crate_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"standard"
+display_name = "Standard Tech Crate"
+gem_cost = 50
+color = Color(0, 0.9, 1, 1)
+cores_min = 800
+cores_max = 1600
+cores_weight = 70.0
+blueprint_weight = 30.0
+blueprint_stacks = 1

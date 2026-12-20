@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/weapons/twin_laser_turret.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = &"twin_laser"
+display_name = "Twin Laser"
+description = "Auto-firing twin cannons on the ring."
+kind = 0
+max_level = 5
+color = Color(0.2, 0.95, 1, 1)
+level_notes = PackedStringArray("Twin cannons online", "+30% damage, faster fire rate", "+30% damage, faster fire rate", "+30% damage, faster fire rate", "+30% damage, faster fire rate")
+scene = ExtResource("2")
+mount = 1
+starts_owned = true
+fire_sound = &"laser"

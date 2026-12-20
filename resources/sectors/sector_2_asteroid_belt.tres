@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="SectorData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/sector_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/entities/sector_boss.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+sector_id = 2
+sector_name = "Asteroid Belt"
+description = "20 waves. Snipers lurk among the rocks; keep your shield up."
+total_waves = 20
+bg_color = Color(0.07, 0.045, 0.015, 1)
+accent_color = Color(1, 0.7, 0.15, 1)
+enemy_hp_mult = 1.2
+enemy_speed_mult = 1.05
+spawn_rate_mult = 1.05
+tech_core_mult = 1.5
+enabled_enemies = Array[String](["SwarmDrone", "MeteorChunk", "SniperPod"])
+boss_name = "Belt Crusher"
+boss_every = 5
+boss_scene = ExtResource("2")
+hazard_type = "none"
+health_growth = 1.11
+speed_growth_per_wave = 0.03
+max_speed_scale = 1.9
+core_chance = 0.25
+victory_core_bonus = 40

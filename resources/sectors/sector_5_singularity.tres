@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="SectorData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/sector_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/entities/sector_boss.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+sector_id = 5
+sector_name = "Singularity"
+description = "30 waves around a black hole. Gravity drags every enemy faster the closer it gets."
+total_waves = 30
+bg_color = Color(0.008, 0.006, 0.0, 1)
+accent_color = Color(1, 0.82, 0.2, 1)
+enemy_hp_mult = 2.2
+enemy_speed_mult = 1.2
+spawn_rate_mult = 1.3
+tech_core_mult = 4.5
+enabled_enemies = Array[String](["SwarmDrone", "MeteorChunk", "SniperPod", "LeechMine", "ShieldedDrone"])
+boss_name = "Event Horizon"
+boss_every = 5
+boss_scene = ExtResource("2")
+hazard_type = "gravity_pull"
+health_growth = 1.08
+speed_growth_per_wave = 0.035
+max_speed_scale = 2.2
+core_chance = 0.25
+victory_core_bonus = 150
+gravity_strength = 2.5
+gravity_range = 1000.0

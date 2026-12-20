@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemySpawnData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/enemy_spawn_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/entities/meteor_chunk.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+enemy_name = "MeteorChunk"
+scene = ExtResource("2")
+min_wave = 2
+weight = 4.0
+max_per_wave = 0
+endless_max_per_wave = -1

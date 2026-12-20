@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MissionData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"destroy_drones"
+title = "Destroy %d Drones"
+stat = &"drones_destroyed"
+track = 0
+target = 150
+reward_cores = 60
+reward_gems = 5

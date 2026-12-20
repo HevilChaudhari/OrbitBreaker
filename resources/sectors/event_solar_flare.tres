@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="SectorData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/sector_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/entities/sector_boss.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+sector_id = 0
+sector_name = "Solar Flare Rush"
+description = "20 waves at blistering pace. Every Tech Core you earn counts double."
+total_waves = 20
+bg_color = Color(0.08, 0.035, 0.01, 1)
+accent_color = Color(1, 0.55, 0.15, 1)
+enemy_hp_mult = 1.0
+enemy_speed_mult = 1.25
+spawn_rate_mult = 1.5
+tech_core_mult = 2.0
+enabled_enemies = Array[String](["SwarmDrone", "MeteorChunk", "SniperPod"])
+boss_name = "Solar Tyrant"
+boss_every = 5
+boss_scene = ExtResource("2")
+hazard_type = "none"
+health_growth = 1.13
+speed_growth_per_wave = 0.035
+max_speed_scale = 2.4
+core_chance = 0.3
+victory_core_bonus = 40

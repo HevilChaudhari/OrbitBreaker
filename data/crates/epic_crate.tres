@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CrateData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/crate_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"epic"
+display_name = "Epic Tech Crate"
+gem_cost = 150
+color = Color(1, 0.8, 0.2, 1)
+cores_min = 3000
+cores_max = 5500
+cores_weight = 40.0
+blueprint_weight = 60.0
+blueprint_stacks = 2

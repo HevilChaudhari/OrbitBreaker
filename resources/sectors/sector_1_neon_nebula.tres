@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="SectorData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/sector_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/entities/sector_boss.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+sector_id = 1
+sector_name = "Neon Nebula"
+description = "15 waves of drones and drifting rock. A gentle start."
+total_waves = 15
+bg_color = Color(0.02, 0.03, 0.07, 1)
+accent_color = Color(0, 0.9, 1, 1)
+enemy_hp_mult = 1.0
+enemy_speed_mult = 1.0
+spawn_rate_mult = 1.0
+tech_core_mult = 1.0
+enabled_enemies = Array[String](["SwarmDrone", "MeteorChunk"])
+boss_name = "Nebula Warden"
+boss_every = 5
+boss_scene = ExtResource("2")
+hazard_type = "none"
+health_growth = 1.13
+speed_growth_per_wave = 0.03
+max_speed_scale = 1.8
+core_chance = 0.25
+victory_core_bonus = 25

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BlueprintData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/blueprint_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"armor_plating"
+display_name = "Armor Plating"
+description = "Permanently adds starting hull."
+stat = &"hull"
+value_per_stack = 6.0
+max_stacks = 10
+color = Color(0.3, 1, 0.7, 1)

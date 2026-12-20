@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="SectorData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/sector_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/entities/sector_boss.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+sector_id = 4
+sector_name = "Cryo Rift"
+description = "25 waves of hardened enemies. Energy-shielded drones soak up fire."
+total_waves = 25
+bg_color = Color(0.015, 0.06, 0.085, 1)
+accent_color = Color(0.45, 0.95, 0.85, 1)
+enemy_hp_mult = 1.8
+enemy_speed_mult = 1.12
+spawn_rate_mult = 1.2
+tech_core_mult = 3.0
+enabled_enemies = Array[String](["SwarmDrone", "MeteorChunk", "SniperPod", "LeechMine", "ShieldedDrone"])
+boss_name = "Frost Leviathan"
+boss_every = 5
+boss_scene = ExtResource("2")
+hazard_type = "none"
+health_growth = 1.09
+speed_growth_per_wave = 0.035
+max_speed_scale = 2.1
+core_chance = 0.25
+victory_core_bonus = 90

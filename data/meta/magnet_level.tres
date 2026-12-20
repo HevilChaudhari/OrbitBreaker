@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MetaUpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/meta_upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"magnet_level"
+display_name = "Tractor Beam"
+description = "Starting range at which shards are pulled to the station."
+color = Color(0.62, 0.42, 1, 1)
+max_level = 10
+base_value = 0.0
+value_per_level = 40.0
+value_format = "+%d px"
+display_scale = 1.0
+base_cost = 15
+cost_growth = 1.3

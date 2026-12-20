@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/entities/station.gd" id="1"]
+
+[node name="Station" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Hull" type="Polygon2D" parent="."]
+color = Color(0.02, 0.16, 0.22, 1)
+antialiased = true
+polygon = PackedVector2Array(62, 0, 31, 53.69, -31, 53.69, -62, 0, -31, -53.69, 31, -53.69)
+
+[node name="Glow" type="Line2D" parent="."]
+points = PackedVector2Array(62, 0, 31, 53.69, -31, 53.69, -62, 0, -31, -53.69, 31, -53.69)
+closed = true
+width = 20.0
+default_color = Color(0, 0.95, 1, 0.22)
+joint_mode = 2
+
+[node name="Outline" type="Line2D" parent="."]
+points = PackedVector2Array(62, 0, 31, 53.69, -31, 53.69, -62, 0, -31, -53.69, 31, -53.69)
+closed = true
+width = 6.0
+default_color = Color(0, 0.95, 1, 1)
+joint_mode = 2
+antialiased = true
+
+[node name="Core" type="Node2D" parent="."]
+
+[node name="CoreFill" type="Polygon2D" parent="Core"]
+color = Color(0, 0.95, 1, 0.35)
+antialiased = true
+polygon = PackedVector2Array(30, 0, 15, 25.98, -15, 25.98, -30, 0, -15, -25.98, 15, -25.98)
+
+[node name="CoreOutline" type="Line2D" parent="Core"]
+points = PackedVector2Array(30, 0, 15, 25.98, -15, 25.98, -30, 0, -15, -25.98, 15, -25.98)
+closed = true
+width = 4.0
+default_color = Color(0.7, 1, 1, 1)
+joint_mode = 2
+antialiased = true

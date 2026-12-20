@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/entities/swarm_drone.gd" id="1"]
+
+[node name="SwarmDrone" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Body" type="Polygon2D" parent="."]
+color = Color(0.35, 0.03, 0.2, 1)
+antialiased = true
+polygon = PackedVector2Array(26, 0, -16, 18, -8, 0, -16, -18)
+
+[node name="Outline" type="Line2D" parent="."]
+points = PackedVector2Array(26, 0, -16, 18, -8, 0, -16, -18)
+closed = true
+width = 4.0
+default_color = Color(1, 0.2, 0.6, 1)
+joint_mode = 2
+antialiased = true

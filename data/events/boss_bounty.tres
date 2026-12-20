@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EventData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/event_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"boss_bounty"
+display_name = "Boss Bounty"
+description = "Defeat 3 Sector Guardians in any run for a bonus Gem payout."
+kind = 1
+color = Color(1, 0.3, 0.55, 1)
+stat = &"bosses_defeated"
+target = 3
+reward_cores = 0
+reward_gems = 40

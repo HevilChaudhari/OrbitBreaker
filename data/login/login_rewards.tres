@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LoginRewardSchedule" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/login_reward_schedule.gd" id="1"]
+[ext_resource type="Resource" path="res://data/crates/epic_crate.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+cores = PackedInt32Array(100, 150, 200, 300, 400, 500, 750)
+gems = PackedInt32Array(5, 5, 10, 10, 15, 20, 50)
+final_day_crate = ExtResource("2")

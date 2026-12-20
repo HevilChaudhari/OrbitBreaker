@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"shard_magnet"
+display_name = "Larger Shard Magnet"
+description = "Energy shards are pulled in from further away."
+kind = 1
+max_level = 5
+color = Color(1, 0.8, 0.2, 1)
+level_notes = PackedStringArray("+60 px magnet range", "+60 px magnet range", "+60 px magnet range", "+60 px magnet range", "+60 px magnet range")
+stat = &"magnet_range"
+value_per_level = 60.0

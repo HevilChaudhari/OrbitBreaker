@@ -1,0 +1,34 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot build/import leftovers
+*.translation
+.mono/
+data_*/
+mono_crash.*.json
+
+# Exports and signing. Never commit keystores or built packages.
+*.aab
+*.apk
+*.ipa
+*.keystore
+*.jks
+*.p12
+export_credentials.cfg
+/builds/
+/export/
+
+# Local settings and save data (the game writes these to user://, outside the project,
+# but a stray copy should never be committed)
+save_data.json
+settings.json
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini

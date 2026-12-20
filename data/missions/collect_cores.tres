@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MissionData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"collect_cores"
+title = "Collect %d Tech Cores"
+stat = &"cores_collected"
+track = 0
+target = 40
+reward_cores = 70
+reward_gems = 6

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/weapon_data.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/weapons/missile_launcher.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = &"homing_missiles"
+display_name = "Homing Missiles"
+description = "Launches missiles from the station that curve toward the closest enemy."
+kind = 0
+max_level = 5
+color = Color(1, 0.85, 0.2, 1)
+level_notes = PackedStringArray("1 missile every ~3 seconds", "Faster reload, +1 damage", "+1 missile per salvo", "Faster reload, +1 damage", "+1 missile per salvo")
+scene = ExtResource("2")
+mount = 3
+fire_sound = &"missile"

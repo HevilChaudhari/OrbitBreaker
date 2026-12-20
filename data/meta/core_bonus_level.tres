@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MetaUpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/meta_upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"core_bonus_level"
+display_name = "Core Salvage"
+description = "Bonus Tech Cores banked at the end of every run."
+color = Color(1, 0.8, 0.2, 1)
+max_level = 10
+base_value = 0.0
+value_per_level = 0.1
+value_format = "+%d%%"
+display_scale = 100.0
+base_cost = 40
+cost_growth = 1.45

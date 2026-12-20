@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/entities/leech_mine.gd" id="1"]
+
+[node name="LeechMine" type="Node2D"]
+script = ExtResource("1")
+max_health = 4.0
+hit_radius = 32.0
+contact_damage = 30.0
+emp_charge_value = 8.0
+vfx_color = Color(1, 0.25, 0.2, 1)
+
+[node name="Body" type="Polygon2D" parent="."]
+color = Color(0.28, 0.02, 0.05, 1)
+antialiased = true
+polygon = PackedVector2Array(34.0, 0.0, 19.4, 8.0, 24.0, 24.0, 8.0, 19.4, 0.0, 34.0, -8.0, 19.4, -24.0, 24.0, -19.4, 8.0, -34.0, 0.0, -19.4, -8.0, -24.0, -24.0, -8.0, -19.4, -0.0, -34.0, 8.0, -19.4, 24.0, -24.0, 19.4, -8.0)
+
+[node name="Outline" type="Line2D" parent="."]
+points = PackedVector2Array(34.0, 0.0, 19.4, 8.0, 24.0, 24.0, 8.0, 19.4, 0.0, 34.0, -8.0, 19.4, -24.0, 24.0, -19.4, 8.0, -34.0, 0.0, -19.4, -8.0, -24.0, -24.0, -8.0, -19.4, -0.0, -34.0, 8.0, -19.4, 24.0, -24.0, 19.4, -8.0)
+closed = true
+width = 4.0
+default_color = Color(1, 0.2, 0.25, 1)
+joint_mode = 2
+antialiased = true
+
+[node name="Core" type="Polygon2D" parent="."]
+color = Color(1, 0.55, 0.45, 1)
+antialiased = true
+polygon = PackedVector2Array(9.0, 0.0, 7.8, 4.5, 4.5, 7.8, 0.0, 9.0, -4.5, 7.8, -7.8, 4.5, -9.0, 0.0, -7.8, -4.5, -4.5, -7.8, -0.0, -9.0, 4.5, -7.8, 7.8, -4.5)

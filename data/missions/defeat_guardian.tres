@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MissionData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"defeat_guardian"
+title = "Defeat %d Sector Guardian"
+stat = &"bosses_defeated"
+track = 0
+target = 1
+reward_cores = 90
+reward_gems = 8
